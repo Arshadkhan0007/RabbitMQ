@@ -1,0 +1,27 @@
+server:
+  port: 8091
+
+spring:
+  application:
+    name: consumer
+
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+    listener:
+      simple:
+        acknowledge-mode: manual
+
+    queue-name: practice_queue
+    retry-queue-name: practice_retry_queue
+    dlq_name: practice_dlq_name
+
+    exchange-name: practice_exchange
+    retry-exchange-name: practice_retry_exchange
+    dlq-exchange-name: practice_dlq_exchange
+
+    routing-key: practice_routing_key
+    dlq-routing-key: practice_dlq_routing_key

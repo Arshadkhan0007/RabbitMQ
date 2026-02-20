@@ -1,0 +1,22 @@
+server:
+  port: 8090
+
+spring:
+  application:
+    name: producer
+
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+    queue-name: practice_queue
+    retry-queue-name: practice_retry_queue
+
+
+    exchange-name: practice_exchange
+    retry-exchange-name: practice_retry_exchange
+
+    routing-key: practice_routing_key
+
